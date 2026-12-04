@@ -225,8 +225,8 @@ Transform:
   m_GameObject: {fileID: 75388121}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.39749187, z: -0, w: 0.91760576}
-  m_LocalPosition: {x: -2.55, y: 0.52, z: -1.165}
-  m_LocalScale: {x: 0.26767504, y: 1.2938, z: 0.9787345}
+  m_LocalPosition: {x: -2.55, y: 1.53, z: -1.165}
+  m_LocalScale: {x: 0.26767504, y: 3.39, z: 0.9787345}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 724779305}
@@ -337,8 +337,8 @@ Transform:
   m_GameObject: {fileID: 112616025}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.39749187, z: -0, w: 0.91760576}
-  m_LocalPosition: {x: -0.995, y: 0.52, z: -2.625}
-  m_LocalScale: {x: 0.26767504, y: 1.2938, z: 0.9787345}
+  m_LocalPosition: {x: -0.995, y: 1.53, z: -2.625}
+  m_LocalScale: {x: 0.26767504, y: 3.39, z: 0.9787345}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 724779305}
@@ -2282,8 +2282,8 @@ Transform:
   m_GameObject: {fileID: 819073325}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.92617536, z: -0, w: 0.37709314}
-  m_LocalPosition: {x: -1.85, y: 0.52, z: 1.68}
-  m_LocalScale: {x: 0.267675, y: 1.2938, z: 2.53145}
+  m_LocalPosition: {x: -1.85, y: 1.53, z: 1.68}
+  m_LocalScale: {x: 0.267675, y: 3.39, z: 2.53145}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 724779305}
@@ -8118,7 +8118,7 @@ GameObject:
   - component: {fileID: 1175551394}
   - component: {fileID: 1175551399}
   - component: {fileID: 1175551400}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: EnemyBody
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9820,8 +9820,8 @@ Transform:
   m_GameObject: {fileID: 1570578131}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.39749187, z: -0, w: 0.91760576}
-  m_LocalPosition: {x: 2.48, y: 0.52, z: 0.94}
-  m_LocalScale: {x: 0.26767504, y: 1.2938, z: 0.8681862}
+  m_LocalPosition: {x: 2.48, y: 1.53, z: 0.94}
+  m_LocalScale: {x: 0.26767504, y: 3.39, z: 0.8681862}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 724779305}
@@ -15392,7 +15392,7 @@ GameObject:
   - component: {fileID: 1793043987}
   - component: {fileID: 1793043988}
   - component: {fileID: 1793043989}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Enemy
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15903,8 +15903,8 @@ Transform:
   m_GameObject: {fileID: 1832493301}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.92617536, z: -0, w: 0.37709314}
-  m_LocalPosition: {x: 1.925, y: 0.52, z: -2.005}
-  m_LocalScale: {x: 0.267675, y: 1.2938, z: 2.53145}
+  m_LocalPosition: {x: 1.925, y: 1.53, z: -2.005}
+  m_LocalScale: {x: 0.267675, y: 3.39, z: 2.53145}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 724779305}
@@ -16885,8 +16885,8 @@ Transform:
   m_GameObject: {fileID: 2105751454}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.39749187, z: -0, w: 0.91760576}
-  m_LocalPosition: {x: 0.92, y: 0.52, z: 2.4}
-  m_LocalScale: {x: 0.26767504, y: 1.2938, z: 0.8681862}
+  m_LocalPosition: {x: 0.92, y: 1.53, z: 2.4}
+  m_LocalScale: {x: 0.26767504, y: 3.39, z: 0.8681862}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 724779305}
